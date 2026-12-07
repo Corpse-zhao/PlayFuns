@@ -97,8 +97,8 @@ jobs:
         with:
           name: NinebotDash-unsigned-ipa
           path: |
-            dist/NinebotDash-*-unsigned.ipa
-            dist/NinebotDash-*-unsigned.ipa.sha256
+            dist/PlayFuns-*-unsigned.ipa
+            dist/PlayFuns-*-unsigned.ipa.sha256
 
   build-apk:
     if: false  # 暂不做 Android：缺发布签名密钥
