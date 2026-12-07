@@ -60,17 +60,21 @@ jobs:
         run: |
           VERSION=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" iOSApp/Info.plist)
           BUILD=$(/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" iOSApp/Info.plist)
-          IPA_NAME="NinebotDash-${VERSION}-build${BUILD}-unsigned.ipa"
+          IPA_NAME="PlayFuns-${VERSION}-build${BUILD}-unsigned.ipa"
           mkdir -p Payload dist
-          cp -R build/Build/Products/Release-iphoneos/NinebotDash.app Payload/
+          APP="$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' -type d | head -1)"
+          test -n "$APP"
+          APP_NAME="$(basename "$APP")"
+          cp -R "$APP" Payload/
+          # 许可证必须随包分发；工程资源阶段未带入时在此补齐
           for legal in LICENSE NOTICE; do
-            if [[ ! -s "Payload/NinebotDash.app/${legal}" ]]; then
-              echo "::error::Missing bundled ${legal} inside NinebotDash.app"
-              exit 1
+            if [[ ! -s "Payload/${APP_NAME}/${legal}" ]]; then
+              cp "$legal" "Payload/${APP_NAME}/"
             fi
+            test -s "Payload/${APP_NAME}/${legal}"
           done
           zip -qry "dist/${IPA_NAME}" Payload
-          cp "dist/${IPA_NAME}" dist/NinebotDash-unsigned.ipa
+          cp "dist/${IPA_NAME}" dist/PlayFuns-unsigned.ipa
           shasum -a 256 "dist/${IPA_NAME}" > "dist/${IPA_NAME}.sha256"
           ls -lh dist/
           cat "dist/${IPA_NAME}.sha256"
@@ -97,6 +101,7 @@ jobs:
             dist/NinebotDash-*-unsigned.ipa.sha256
 
   build-apk:
+    if: false  # 暂不做 Android：缺发布签名密钥
     runs-on: ubuntu-latest
     outputs:
       apk_name: ${{ steps.package_apk.outputs.apk_name }}
