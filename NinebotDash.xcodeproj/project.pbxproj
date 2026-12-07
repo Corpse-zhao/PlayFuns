@@ -73,12 +73,12 @@
 		C1CE6208A70195F8F7C0DBCF /* ChromaFluxTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 508F42E381F39B56A20275EB /* ChromaFluxTheme.swift */; };
 		3F1B202D7E77F8645A787AD1 /* ClaudeNobleTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C7B9DA4D45C78D850253FAA /* ClaudeNobleTheme.swift */; };
 		FFDE89BFD58A7139BDF19282 /* CoinOpTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0067B613E2032D2132179291 /* CoinOpTheme.swift */; };
+		2F88B447B77185E18A585471 /* GundamRX78Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD9BE6FCC2FC3C4262DAD85 /* GundamRX78Theme.swift */; };
 		13908D18723F0EF9C2031675 /* HajimiaoTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD55132DCEF37B35667BBE45 /* HajimiaoTheme.swift */; };
 		ADC18E46F5C5DB65080DA0DB /* LightDotsTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD657A8C112B44C0F0103C39 /* LightDotsTheme.swift */; };
 		4C967E2152963F2C83EC95F3 /* MoonTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D9D7FE5E17342A9472F439C /* MoonTheme.swift */; };
 		CB4BB2B41C2AEFCDC32CEB02 /* OrbitalPostTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABA9AEDDEF2594ED90B8DAE8 /* OrbitalPostTheme.swift */; };
 		DBDCA40D730120552D776D27 /* PocketArcadeTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093FFAE6C9D8504D018ACE42 /* PocketArcadeTheme.swift */; };
-		80D5F814F631D78D20AF229E /* PulseTunnelTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D9E90740BF1D510C7AFE82 /* PulseTunnelTheme.swift */; };
 		303D58C7BBC7ED0E786238A3 /* Studio4580012345Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33C5789066E95996E8B986F /* Studio4580012345Theme.swift */; };
 		F47E5AE6C3032CF79F1EEA9B /* WindlineTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227A2D88DC28845EB68B6FA6 /* WindlineTheme.swift */; };
 		1A8FE7D0C8517FB8C1D0C544 /* CyberSportTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ED7DB15D19CA74C86361639 /* CyberSportTheme.swift */; };
@@ -186,6 +186,7 @@
 		FC95567A8E3DF6211DC907CD /* firefly_sam_core.png in Resources */ = {isa = PBXBuildFile; fileRef = 4929D098C1381BDA5131CB17 /* firefly_sam_core.png */; };
 		A12C7545A32D5C35FC48E8C7 /* firefly_sam_wing_l.png in Resources */ = {isa = PBXBuildFile; fileRef = D681BE8B1AB835A4196F67FA /* firefly_sam_wing_l.png */; };
 		CBCFAF8221B1533C5FE33F79 /* firefly_sam_wing_r.png in Resources */ = {isa = PBXBuildFile; fileRef = 808B3AA10B37E96E199955D1 /* firefly_sam_wing_r.png */; };
+		8B89F72BF148975E52A89D57 /* mecha_hero.png in Resources */ = {isa = PBXBuildFile; fileRef = 7EF3CEB16CD5E65815B68FB7 /* mecha_hero.png */; };
 		D5DFAFB264DD606C02A0D6F6 /* hajimiao_body.png in Resources */ = {isa = PBXBuildFile; fileRef = 64688F1E76F739618363A47C /* hajimiao_body.png */; };
 		0C19C5964ACF8BE42FF8286F /* hajimiao_bubble.png in Resources */ = {isa = PBXBuildFile; fileRef = FD764821470E84C713246C9D /* hajimiao_bubble.png */; };
 		0BB1A38E02BA93E79DE2225F /* hajimiao_ear_l.png in Resources */ = {isa = PBXBuildFile; fileRef = 566C377A1EC81F685F198B9B /* hajimiao_ear_l.png */; };
@@ -288,12 +289,12 @@
 		508F42E381F39B56A20275EB /* ChromaFluxTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ChromaFluxTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/ChromaFluxTheme.swift"; sourceTree = "<group>"; };
 		6C7B9DA4D45C78D850253FAA /* ClaudeNobleTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ClaudeNobleTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/ClaudeNobleTheme.swift"; sourceTree = "<group>"; };
 		0067B613E2032D2132179291 /* CoinOpTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CoinOpTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/CoinOpTheme.swift"; sourceTree = "<group>"; };
+		9FD9BE6FCC2FC3C4262DAD85 /* GundamRX78Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GundamRX78Theme.swift"; path = "Sources/NinebotDashCore/Themes/Community/GundamRX78Theme.swift"; sourceTree = "<group>"; };
 		CD55132DCEF37B35667BBE45 /* HajimiaoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HajimiaoTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/HajimiaoTheme.swift"; sourceTree = "<group>"; };
 		CD657A8C112B44C0F0103C39 /* LightDotsTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LightDotsTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/LightDotsTheme.swift"; sourceTree = "<group>"; };
 		4D9D7FE5E17342A9472F439C /* MoonTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MoonTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/MoonTheme.swift"; sourceTree = "<group>"; };
 		ABA9AEDDEF2594ED90B8DAE8 /* OrbitalPostTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OrbitalPostTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/OrbitalPostTheme.swift"; sourceTree = "<group>"; };
 		093FFAE6C9D8504D018ACE42 /* PocketArcadeTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PocketArcadeTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/PocketArcadeTheme.swift"; sourceTree = "<group>"; };
-		91D9E90740BF1D510C7AFE82 /* PulseTunnelTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PulseTunnelTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/PulseTunnelTheme.swift"; sourceTree = "<group>"; };
 		C33C5789066E95996E8B986F /* Studio4580012345Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Studio4580012345Theme.swift"; path = "Sources/NinebotDashCore/Themes/Community/Studio4580012345Theme.swift"; sourceTree = "<group>"; };
 		227A2D88DC28845EB68B6FA6 /* WindlineTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WindlineTheme.swift"; path = "Sources/NinebotDashCore/Themes/Community/WindlineTheme.swift"; sourceTree = "<group>"; };
 		4ED7DB15D19CA74C86361639 /* CyberSportTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CyberSportTheme.swift"; path = "Sources/NinebotDashCore/Themes/CyberSportTheme.swift"; sourceTree = "<group>"; };
@@ -401,6 +402,7 @@
 		4929D098C1381BDA5131CB17 /* firefly_sam_core.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "firefly_sam_core.png"; path = "Sources/NinebotDashCore/Resources/Firefly/firefly_sam_core.png"; sourceTree = "<group>"; };
 		D681BE8B1AB835A4196F67FA /* firefly_sam_wing_l.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "firefly_sam_wing_l.png"; path = "Sources/NinebotDashCore/Resources/Firefly/firefly_sam_wing_l.png"; sourceTree = "<group>"; };
 		808B3AA10B37E96E199955D1 /* firefly_sam_wing_r.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "firefly_sam_wing_r.png"; path = "Sources/NinebotDashCore/Resources/Firefly/firefly_sam_wing_r.png"; sourceTree = "<group>"; };
+		7EF3CEB16CD5E65815B68FB7 /* mecha_hero.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "mecha_hero.png"; path = "Sources/NinebotDashCore/Resources/GundamRX78/mecha_hero.png"; sourceTree = "<group>"; };
 		64688F1E76F739618363A47C /* hajimiao_body.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "hajimiao_body.png"; path = "Sources/NinebotDashCore/Resources/Hajimiao/hajimiao_body.png"; sourceTree = "<group>"; };
 		FD764821470E84C713246C9D /* hajimiao_bubble.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "hajimiao_bubble.png"; path = "Sources/NinebotDashCore/Resources/Hajimiao/hajimiao_bubble.png"; sourceTree = "<group>"; };
 		566C377A1EC81F685F198B9B /* hajimiao_ear_l.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "hajimiao_ear_l.png"; path = "Sources/NinebotDashCore/Resources/Hajimiao/hajimiao_ear_l.png"; sourceTree = "<group>"; };
@@ -524,12 +526,12 @@
 				508F42E381F39B56A20275EB /* ChromaFluxTheme.swift */,
 				6C7B9DA4D45C78D850253FAA /* ClaudeNobleTheme.swift */,
 				0067B613E2032D2132179291 /* CoinOpTheme.swift */,
+				9FD9BE6FCC2FC3C4262DAD85 /* GundamRX78Theme.swift */,
 				CD55132DCEF37B35667BBE45 /* HajimiaoTheme.swift */,
 				CD657A8C112B44C0F0103C39 /* LightDotsTheme.swift */,
 				4D9D7FE5E17342A9472F439C /* MoonTheme.swift */,
 				ABA9AEDDEF2594ED90B8DAE8 /* OrbitalPostTheme.swift */,
 				093FFAE6C9D8504D018ACE42 /* PocketArcadeTheme.swift */,
-				91D9E90740BF1D510C7AFE82 /* PulseTunnelTheme.swift */,
 				C33C5789066E95996E8B986F /* Studio4580012345Theme.swift */,
 				227A2D88DC28845EB68B6FA6 /* WindlineTheme.swift */,
 				4ED7DB15D19CA74C86361639 /* CyberSportTheme.swift */,
@@ -623,6 +625,7 @@
 				4929D098C1381BDA5131CB17 /* firefly_sam_core.png */,
 				D681BE8B1AB835A4196F67FA /* firefly_sam_wing_l.png */,
 				808B3AA10B37E96E199955D1 /* firefly_sam_wing_r.png */,
+				7EF3CEB16CD5E65815B68FB7 /* mecha_hero.png */,
 				64688F1E76F739618363A47C /* hajimiao_body.png */,
 				FD764821470E84C713246C9D /* hajimiao_bubble.png */,
 				566C377A1EC81F685F198B9B /* hajimiao_ear_l.png */,
@@ -813,6 +816,7 @@
 				FC95567A8E3DF6211DC907CD /* firefly_sam_core.png in Resources */,
 				A12C7545A32D5C35FC48E8C7 /* firefly_sam_wing_l.png in Resources */,
 				CBCFAF8221B1533C5FE33F79 /* firefly_sam_wing_r.png in Resources */,
+				8B89F72BF148975E52A89D57 /* mecha_hero.png in Resources */,
 				D5DFAFB264DD606C02A0D6F6 /* hajimiao_body.png in Resources */,
 				0C19C5964ACF8BE42FF8286F /* hajimiao_bubble.png in Resources */,
 				0BB1A38E02BA93E79DE2225F /* hajimiao_ear_l.png in Resources */,
@@ -919,12 +923,12 @@
 				C1CE6208A70195F8F7C0DBCF /* ChromaFluxTheme.swift in Sources */,
 				3F1B202D7E77F8645A787AD1 /* ClaudeNobleTheme.swift in Sources */,
 				FFDE89BFD58A7139BDF19282 /* CoinOpTheme.swift in Sources */,
+				2F88B447B77185E18A585471 /* GundamRX78Theme.swift in Sources */,
 				13908D18723F0EF9C2031675 /* HajimiaoTheme.swift in Sources */,
 				ADC18E46F5C5DB65080DA0DB /* LightDotsTheme.swift in Sources */,
 				4C967E2152963F2C83EC95F3 /* MoonTheme.swift in Sources */,
 				CB4BB2B41C2AEFCDC32CEB02 /* OrbitalPostTheme.swift in Sources */,
 				DBDCA40D730120552D776D27 /* PocketArcadeTheme.swift in Sources */,
-				80D5F814F631D78D20AF229E /* PulseTunnelTheme.swift in Sources */,
 				303D58C7BBC7ED0E786238A3 /* Studio4580012345Theme.swift in Sources */,
 				F47E5AE6C3032CF79F1EEA9B /* WindlineTheme.swift in Sources */,
 				1A8FE7D0C8517FB8C1D0C544 /* CyberSportTheme.swift in Sources */,
