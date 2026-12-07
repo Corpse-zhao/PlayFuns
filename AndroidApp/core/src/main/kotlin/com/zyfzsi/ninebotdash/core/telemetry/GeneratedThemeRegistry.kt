@@ -47,7 +47,7 @@ enum class DashboardTheme(
     HAJIMIAO("hajimiao", "哈吉喵", "三挡变阻器神圣进化 · 眨眼Wink摇尾 · 导航同屏", "异色瞳猫娘", "二次元星梦猫娘三挡滑动变阻器动态座舱：随车速（0-25 / 25-50 / 50+ km/h 或峰值满把）由双手托腮卖萌猫娘丝滑蜕变为自信微笑站姿与星穹捧星祈愿神女，联动色温升温、丁达尔圣光束与三挡变阻器游标条。", ThemeTier.COMMUNITY, "@JZSTAR01", "https://github.com/JZSTAR01", false),
     BIG_FISH("bigfish", "蓝色大肥鱼", "三挡变阻器神圣进化 · 挥手摇尾扇耳 · 导航同屏", "深海鲸鱼娘", "二次元深海鲸鱼娘三挡滑动变阻器动态座舱：随车速（0-25 / 25-50 / 50+ km/h 或峰值满把）由元气挥手小鲸女仆丝滑蜕变为金叶花冠蓝白精灵裙与金冠白纱执深海星辉权杖大圣女，联动色温升温与三挡变阻器游标条。", ThemeTier.COMMUNITY, "@JZSTAR01", "https://github.com/JZSTAR01", false),
     CLAUDE_NOBLE("claudenoble", "傲娇大小姐", "三挡变阻器神圣进化 · 傲娇歪头圣女 · 导航同屏", "暖橘贵族风", "二次元暖橘贵族大小姐三挡滑动变阻器动态座舱：随车速（0-25 / 25-50 / 50+ km/h 或峰值满把）由叉腰傲娇大小姐丝滑蜕变为手挽金纹圣典浅笑淑女与白金头纱执黄金太阳权杖大圣女，联动色温升温与三挡变阻器游标条。", ThemeTier.COMMUNITY, "@JZSTAR01", "https://github.com/JZSTAR01", false),
-    PULSE_TUNNEL("pulsetunnel", "脉冲隧道", "持续外扩光环 · 旋转光栅 · 速度驱动强度", "全屏流动光环", "深空底上的同心光环以恒定节奏向外扩散并淡出，配合缓慢旋转的放射光栅与横向扫描线形成持续流动感；车速越高光环越亮、外扩越快，中部显示整瓦功率或纵向 G，底部无框排布时间、电压与单次里程。", ThemeTier.COMMUNITY, "@playfuns", "https://github.com/Corpse-zhao", false);
+    GUNDAM_RX78("gundamrx78", "光爆座舱", "放射光爆 · 弧形表 · 机甲立绘", "机甲 HUD", "深蓝座舱底色上，放射状光爆以缓慢旋转与呼吸节奏向外扩张，上方弧形刻度表随车速点亮；左侧白色机甲立绘轻微浮动，中央大字号车速在骑行距离下依然清晰，底部以三个无框大数字呈现电压、电量与续航。", ThemeTier.COMMUNITY, "@playfuns", "https://github.com/Corpse-zhao", false);
 
     val isCommunity: Boolean
         get() = tier == ThemeTier.COMMUNITY
@@ -81,7 +81,7 @@ enum class DashboardTheme(
             HAJIMIAO -> ThemeCapabilities(isReactiveLayout = true, supportsNavigation = true, usesMapBackdrop = true, isContinuousDynamic = true, usesFullScreenMap = false, requiresNinebotBLE = false, usesGear = false)
             BIG_FISH -> ThemeCapabilities(isReactiveLayout = true, supportsNavigation = true, usesMapBackdrop = true, isContinuousDynamic = true, usesFullScreenMap = false, requiresNinebotBLE = false, usesGear = false)
             CLAUDE_NOBLE -> ThemeCapabilities(isReactiveLayout = true, supportsNavigation = true, usesMapBackdrop = true, isContinuousDynamic = true, usesFullScreenMap = false, requiresNinebotBLE = false, usesGear = false)
-            PULSE_TUNNEL -> ThemeCapabilities(isReactiveLayout = true, supportsNavigation = true, usesMapBackdrop = true, isContinuousDynamic = true, usesFullScreenMap = false, requiresNinebotBLE = false, usesGear = false)
+            GUNDAM_RX78 -> ThemeCapabilities(isReactiveLayout = true, supportsNavigation = true, usesMapBackdrop = true, isContinuousDynamic = true, usesFullScreenMap = false, requiresNinebotBLE = false, usesGear = false)
         }
 
     val compatibility: ThemeCompatibility
@@ -113,7 +113,7 @@ enum class DashboardTheme(
             HAJIMIAO -> ThemeCompatibility(brands = listOf(DashboardBrand.NINEBOT, DashboardBrand.ZEEHO), screens = listOf(DashboardScreenSize.FOUR_THREE_INCH, DashboardScreenSize.FIVE_INCH, DashboardScreenSize.SIX_TWO_INCH, DashboardScreenSize.SEVEN_INCH), supportsAllBrands = true, supportsAllScreens = true)
             BIG_FISH -> ThemeCompatibility(brands = listOf(DashboardBrand.NINEBOT, DashboardBrand.ZEEHO), screens = listOf(DashboardScreenSize.FOUR_THREE_INCH, DashboardScreenSize.FIVE_INCH, DashboardScreenSize.SIX_TWO_INCH, DashboardScreenSize.SEVEN_INCH), supportsAllBrands = true, supportsAllScreens = true)
             CLAUDE_NOBLE -> ThemeCompatibility(brands = listOf(DashboardBrand.NINEBOT, DashboardBrand.ZEEHO), screens = listOf(DashboardScreenSize.FOUR_THREE_INCH, DashboardScreenSize.FIVE_INCH, DashboardScreenSize.SIX_TWO_INCH, DashboardScreenSize.SEVEN_INCH), supportsAllBrands = true, supportsAllScreens = true)
-            PULSE_TUNNEL -> ThemeCompatibility(brands = listOf(DashboardBrand.NINEBOT, DashboardBrand.ZEEHO), screens = listOf(DashboardScreenSize.FOUR_THREE_INCH, DashboardScreenSize.FIVE_INCH, DashboardScreenSize.SIX_TWO_INCH, DashboardScreenSize.SEVEN_INCH), supportsAllBrands = true, supportsAllScreens = true)
+            GUNDAM_RX78 -> ThemeCompatibility(brands = listOf(DashboardBrand.NINEBOT, DashboardBrand.ZEEHO), screens = listOf(DashboardScreenSize.FOUR_THREE_INCH, DashboardScreenSize.FIVE_INCH, DashboardScreenSize.SIX_TWO_INCH, DashboardScreenSize.SEVEN_INCH), supportsAllBrands = true, supportsAllScreens = true)
         }
 
     val styleTags: List<ThemeStyleTag>
@@ -145,7 +145,7 @@ enum class DashboardTheme(
             HAJIMIAO -> listOf(ThemeStyleTag.SCIFI, ThemeStyleTag.RACING)
             BIG_FISH -> listOf(ThemeStyleTag.SCIFI, ThemeStyleTag.MINIMAL)
             CLAUDE_NOBLE -> listOf(ThemeStyleTag.RACING, ThemeStyleTag.MINIMAL)
-            PULSE_TUNNEL -> listOf(ThemeStyleTag.SCIFI, ThemeStyleTag.MINIMAL)
+            GUNDAM_RX78 -> listOf(ThemeStyleTag.MECHANICAL, ThemeStyleTag.SCIFI)
         }
 
     val primaryStyleLabel: String
